@@ -7,4 +7,4 @@ publish = false
 description = "Local compatibility facade backed entirely by the maintained pastey macro"
 
 [dependencies]
-pastey = "=0.2.3"
+pastey = "=0.2.4"
